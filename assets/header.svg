@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00ff9d"/><stop offset="1" stop-color="#b06cff"/></linearGradient>
+  </defs>
+  <rect width="1000" height="240" fill="url(#g)"/>
+  <path d="M0 190 C250 150 450 235 700 190 S940 175 1000 195 V240 H0Z" fill="#0d1117" fill-opacity="0.28"/>
+  <path d="M0 215 C260 185 480 240 720 212 S950 200 1000 215 V240 H0Z" fill="#0d1117" fill-opacity="0.35"/>
+  <text x="500" y="100" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="54" font-weight="800" fill="#fff">Sarampenta Praveen</text>
+  <text x="500" y="146" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#fff">ML Engineer  •  AI Engineer  •  AI Team Lead @ Synxa IT  •  Founder @ IBrains</text>
+</svg>
