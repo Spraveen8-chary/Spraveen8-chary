@@ -53,7 +53,7 @@ flowchart LR
 | [**Vasool**](https://github.com/Spraveen8-chary/Razorpay-Buildathon-Vasool) | AI revenue-recovery agent for Razorpay: finds failed payments, escalates within compliance rules, keeps an audit trail. *Razorpay AI Buildathon 2026* | `Python` `LLM agents` `Policy engine` |
 | [**Talent Market Scout**](https://github.com/Spraveen8-chary/Talent-Market-Scout-Agent) | Turns a hiring request into a market brief (salary band, skills, outlook) from live job postings | `Python` `Agents` `Adzuna API` |
 | [**Think Canvas**](https://github.com/Spraveen8-chary/Think-Canvas) | Write or draw on a canvas and an AI answers beside it: text, graphs, flowcharts, animations. RAG over your textbooks | `FastAPI` `MongoDB` `RAG` `JS` |
-| [**EduFlex**](https://github.com/Spraveen8-chary/EduFlex) | Adaptive AI learning platform with a RAG chatbot and personalised learning paths | `RAG` `NLP` `MongoDB` |
+| [**EduFlex**](https://github.com/Spraveen8-chary/EduFlex) · [🌐 Live](https://eduflex.ibrains.it.com) | Adaptive AI learning platform with a RAG chatbot and personalised learning paths. *This repo is the initial version; the current, updated code lives in a private repo.* | `RAG` `NLP` `MongoDB` |
 | [**S.E.A.R.C.H**](https://github.com/Spraveen8-chary/S.E.A.R.C.H) | Real-time search with RAG, multi-step reasoning and hallucination reduction | `RAG` `LangChain` `NLP` |
 | [**Training-Data-Bot**](https://github.com/Spraveen8-chary/Training-Data-Bot) | Curates scraped web content into clean datasets for LLM fine-tuning | `Python` `Scraping` `LLMs` |
 
