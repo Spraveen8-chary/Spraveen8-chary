@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff9d,100:b06cff&height=230&section=header&text=Sarampenta%20Praveen&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Agentic%20AI%20Engineer%20%E2%80%A2%20GenAI%20Builder%20%E2%80%A2%20Founder%20%40%20IBrains&descSize=17&descAlignY=60&animation=fadeIn" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff9d,100:b06cff&height=230&section=header&text=Sarampenta%20Praveen&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=AI%20Engineer%20%E2%80%A2%20LLM%20Apps%2C%20Agents%20%26%20Backend%20Systems&descSize=17&descAlignY=60&animation=fadeIn" width="100%" alt="header"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&pause=1200&color=00FF9D&center=true&vCenter=true&width=760&lines=Agents+that+DO+the+work%2C+not+just+answer;RAG+%C2%B7+LLM+infra+%C2%B7+async+AI+pipelines;Founder+%40+IBrains+%7C+Hyderabad+%F0%9F%87%AE%F0%9F%87%B3;Open+to+AI+engineering+roles+%26+collabs" alt="Typing SVG"/></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&pause=1200&color=00FF9D&center=true&vCenter=true&width=760&lines=Agents+that+DO+the+work%2C+not+just+answer;7+production+voice+agents+in+6+Indian+languages;Multi-agent+systems+%C2%B7+evals+%C2%B7+FastAPI;Founder+%40+IBrains+%7C+Hyderabad+%F0%9F%87%AE%F0%9F%87%B3" alt="Typing SVG"/></a>
 
 <br/>
 
@@ -17,15 +17,27 @@
 
 ## 🧠 Who I am
 
-I build **AI agents that finish the job**: review the PR, research the company, run the interview, recover the payment. I'm a Gen AI intern at **Synxa IT** shipping production agents, and the founder of **IBrains**, building AI agents for the digital workforce.
+I build **AI agents that ship to real users**. As a GenAI Engineer Intern at **Synxa IT**, I took 4 AI products from idea to production, owning agent design, backend, evaluation and deployment. I'm also the founder of **IBrains**.
 
 |  |  |
 |:--|:--|
 | 📍 **Based in** | Hyderabad, India |
-| 🏢 **Now** | Gen AI Intern @ Synxa IT · Founder @ IBrains |
-| 🔭 **Working on** | Async LLM pipelines, multi-agent systems, RAG quality |
-| 🎓 **Education** | B.Tech CSE @ KMEC (7.7 CGPA) · Diploma 9.65 CGPA · SSC 10.0 GPA |
+| 🏢 **Now** | GenAI Engineer Intern @ Synxa IT (Nov 2025 –) · Founder @ IBrains |
+| 🔭 **Working on** | Voice agents, multi-agent systems, LLM evaluation |
+| 🎓 **Education** | B.Tech CSE @ KMEC (CGPA 8.0, 2027) · Diploma CSE @ SGM Govt. Polytechnic (CGPA 9.65) |
 | 🤝 **Open to** | AI engineering roles · collaborations · open source |
+
+<br/>
+
+## 📈 Impact at Synxa IT
+
+| | |
+|:--|:--|
+| ⚡ **50 candidates screened in under 10 min** | was 2–3 recruiter hours (FastAPI, Redis, Celery agents) |
+| 📅 **300+ interviews booked** | scheduling agent on Google Calendar via MCP, no recruiter back-and-forth |
+| 🎯 **+30% interview-scoring accuracy** | eval-driven testing: golden datasets, 40+ simulated scenarios |
+| 🔍 **400+ PRs reviewed across 20+ repos** | review turnaround from 50+ hours to 5–15 minutes, inside E2B sandboxes |
+| 🎙️ **100+ real voice calls** | 7 production agents, 6 Indian languages |
 
 <br/>
 
@@ -42,20 +54,27 @@ flowchart LR
     D --> F([Result + audit trail])
 ```
 
-> **The LLM proposes, deterministic code disposes.** Every agent I ship has guardrails, stopping rules and an audit trail.
+> **The LLM proposes, deterministic code disposes.** Guardrails, stopping rules and an audit trail on every agent.
 
 <br/>
 
-## 🚀 Featured projects
+## 🚀 Production work (Synxa IT)
+
+| Product | What it does | Stack |
+|:--|:--|:--|
+| [**Narad**](https://narad.synxait.in) | End-to-end AI hiring platform: voice screening, AI interviews, calendar booking. Its outbound sales agent qualified 40 of 100 inbound leads | `Google ADK` `Gemini` `FastAPI` `PostgreSQL` `Redis` |
+| [**Keel**](https://keel-api.synxait.in) | Multilingual voice-agent platform: 7 production agents, 100+ real calls, 6 Indian languages, mid-call language switching, full-duplex audio | `Gemini Live` `Google ADK` `WebSockets` `AsyncIO` `MCP` |
+| [**L2CET**](https://l2cet.synxait.in) | AI interviewer for technical, behavioral and live-coding rounds. 100+ candidates interviewed by a hierarchical multi-agent system | `Google ADK` `LiteLLM` `FastAPI` `PostgreSQL` |
+| [**LeetDev**](https://leetdev.synxait.in) | AI PR-review agent: reads diffs in repo context and posts inline comments, with untrusted code isolated in sandboxes | `Qwen` `OpenCode` `E2B Sandboxes` |
+
+## 🧪 Personal projects
 
 | Project | What it does | Stack |
 |:--|:--|:--|
 | [**Vasool**](https://github.com/Spraveen8-chary/Razorpay-Buildathon-Vasool) | AI revenue-recovery agent for Razorpay: finds failed payments, escalates within compliance rules, keeps an audit trail. *Razorpay AI Buildathon 2026* | `Python` `LLM agents` `Policy engine` |
-| [**Talent Market Scout**](https://github.com/Spraveen8-chary/Talent-Market-Scout-Agent) | Turns a hiring request into a market brief (salary band, skills, outlook) from live job postings | `Python` `Agents` `Adzuna API` |
-| [**Think Canvas**](https://github.com/Spraveen8-chary/Think-Canvas) | Write or draw on a canvas and an AI answers beside it: text, graphs, flowcharts, animations. RAG over your textbooks | `FastAPI` `MongoDB` `RAG` `JS` |
 | [**EduFlex**](https://github.com/Spraveen8-chary/EduFlex) · [🌐 Live](https://eduflex.ibrains.it.com) | Adaptive AI learning platform with a RAG chatbot and personalised learning paths. *This repo is the initial version; the current, updated code lives in a private repo.* | `RAG` `NLP` `MongoDB` |
-| [**S.E.A.R.C.H**](https://github.com/Spraveen8-chary/S.E.A.R.C.H) | Real-time search with RAG, multi-step reasoning and hallucination reduction | `RAG` `LangChain` `NLP` |
-| [**Training-Data-Bot**](https://github.com/Spraveen8-chary/Training-Data-Bot) | Curates scraped web content into clean datasets for LLM fine-tuning | `Python` `Scraping` `LLMs` |
+| [**Think Canvas**](https://github.com/Spraveen8-chary/Think-Canvas) | Write or draw on a canvas and an AI answers beside it: text, graphs, flowcharts, animations. RAG over your textbooks | `FastAPI` `MongoDB` `RAG` |
+| [**Talent Market Scout**](https://github.com/Spraveen8-chary/Talent-Market-Scout-Agent) | Turns a hiring request into a market brief (salary band, skills, outlook) from live job postings | `Python` `Agents` `Adzuna API` |
 
 <sub>More on the [portfolio](https://spraveen.netlify.app) · [all repositories](https://github.com/Spraveen8-chary?tab=repositories)</sub>
 
@@ -65,41 +84,43 @@ flowchart LR
 
 <div align="center">
 
-**AI / GenAI**<br/>
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+**AI & agents**<br/>
+![Gemini](https://img.shields.io/badge/Gemini_%2B_Gemini_Live-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Google ADK](https://img.shields.io/badge/Google_ADK-4285F4?style=flat-square&logo=google&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![LiteLLM](https://img.shields.io/badge/LiteLLM-111111?style=flat-square)
+![Qwen](https://img.shields.io/badge/Qwen_(open--source_LLMs)-615CED?style=flat-square)
+![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square)
 ![RAG](https://img.shields.io/badge/RAG-00C853?style=flat-square)
-![Agentic AI](https://img.shields.io/badge/Agentic_AI-b06cff?style=flat-square)
+![LLM Evals](https://img.shields.io/badge/LLM_Evals-b06cff?style=flat-square)
 
-**Backend & infra**<br/>
+**Voice AI**<br/>
+![Realtime audio](https://img.shields.io/badge/Full--duplex_audio-FF4B4B?style=flat-square)
+![VAD](https://img.shields.io/badge/VAD_tuning-FF6F00?style=flat-square)
+![AssemblyAI](https://img.shields.io/badge/AssemblyAI_STT-0055FF?style=flat-square)
+![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socketdotio&logoColor=white)
+
+**Backend & data**<br/>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 ![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS_EC2-FF9900?style=flat-square&logo=amazonec2&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Cassandra](https://img.shields.io/badge/Cassandra-1287B1?style=flat-square&logo=apachecassandra&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
-**Languages & tools**<br/>
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+**Infra & tools**<br/>
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonec2&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![E2B](https://img.shields.io/badge/E2B_Sandboxes-FF8800?style=flat-square)
+![OpenCode](https://img.shields.io/badge/OpenCode_CLI_agents-111111?style=flat-square)
 
 </div>
+
+<sub>Earlier work also uses scikit-learn, TensorFlow, Django, Flask and Flutter.</sub>
 
 <br/>
 
@@ -107,20 +128,10 @@ flowchart LR
 
 | | |
 |:--|:--|
-| 🥇 **Srujana Tech Fest, state-level winner** | Face-recognition attendance system, 98% accuracy |
-| 🏅 **Smart Hackathon winner, NGIT** | Adaptive learning system |
+| 🥇 **Srujana Tech Fest, state-level winner** | Face-recognition attendance system |
+| 🏅 **NGIT Smart Hackathon winner** | AI adaptive learning platform |
 | 🥇 **1st place, poster presentation, KMEC** | VR and 2D-to-3D conversion |
 | 🧩 **Razorpay AI Buildathon 2026** | Vasool, AI revenue-recovery agent |
-| 🦈 **Pull Shark** | GitHub achievement for merged pull requests |
-
-<br/>
-
-## 🎯 Right now
-
-- 🔨 Shipping production-grade AI agents at **Synxa IT**
-- 🧠 Scaling **IBrains**: intelligent automation for enterprises
-- 🤝 Exploring multi-agent architectures
-- 🌍 Contributing to open-source AI
 
 <br/>
 
